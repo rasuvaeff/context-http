@@ -16,7 +16,7 @@
 ## Требования
 
 - PHP 8.3 – 8.6
-- `rasuvaeff/context` ^0.5
+- `rasuvaeff/context` ^1.0
 - `psr/http-message` ^2.0, `psr/http-factory` ^1.0, `psr/http-client` ^1.0,
   `psr/http-server-handler` ^1.0, `psr/http-server-middleware` ^1.0
 - `guzzlehttp/guzzle` ^7 — только для `ContextClient` (необязательно)
